@@ -1,0 +1,1 @@
+{"description":"The funniest deadline excuse: the Wi-Fi died two minutes before the deadline.","license":"MIT","main":"main.ts","name":"sweep30nov-deadline-excuse-a","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
