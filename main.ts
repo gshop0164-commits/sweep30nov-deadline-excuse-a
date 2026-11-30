@@ -7,7 +7,8 @@ const EXCUSE =
   "My Wi-Fi died two minutes before the deadline, so I held my laptop out the window like an offering to the router gods.";
 
 async function main(): Promise<void> {
-  if (EXCUSE.length > 120) {
+  // The excuse must stay one line: no newline may sneak into the text.
+  if (EXCUSE.includes("\n") || EXCUSE.length > 120) {
     throw new Error(`Excuse is ${EXCUSE.length} characters, over the 120 limit.`);
   }
   if (EXCUSE.trim().length === 0) {
